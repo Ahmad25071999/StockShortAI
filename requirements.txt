@@ -1,0 +1,12 @@
+
+pandas>=2.2
+numpy>=1.26
+pydantic>=2.8
+pydantic-settings>=2.4
+python-dotenv>=1.0
+requests>=2.32
+tqdm>=4.66
+matplotlib>=3.9
+scipy>=1.13
+torch>=2.3
+vaderSentiment>=3.3.2
